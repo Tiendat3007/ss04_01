@@ -1,6 +1,6 @@
 # Bài 4: Không tin lời "đã xong"
 
-Họ tên: Bùi Tuấn Giang
+Họ tên: Phạm Huỳnh Tiến Đạt
 Lớp: CNTT1
 
 ## Tình huống
